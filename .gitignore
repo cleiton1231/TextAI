@@ -1,0 +1,6 @@
+# Chaves de teste do professor: NUNCA vão para o GitHub
+chaves-teste.txt
+.env
+.env.*
+node_modules/
+.DS_Store
